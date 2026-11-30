@@ -7,7 +7,6 @@
     "icon": "./assets/images/icon_initial.png",
     "scheme": "satfleetmobile",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.yanpablo205.satfleet-mobile",
@@ -29,7 +28,6 @@
           "apiKey": "AIzaSyC8IoCChQObXKcSAmhdtG45b-rJ2XQe6IA"
         }
       },
-      "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
       "package": "com.yanpablo205.satfleet_mobile"
     },
@@ -53,7 +51,11 @@
           }
         }
       ],
-      "@react-native-community/datetimepicker"
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-image",
+      "expo-web-browser",
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": true,
@@ -65,8 +67,5 @@
         "projectId": "861d8eba-ba1b-46b8-bf53-5aaee28e30bf"
       }
     }
-  },
-  "cli": {
-    "appVersionSource": "remote"
   }
 }
